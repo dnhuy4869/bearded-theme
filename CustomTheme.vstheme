@@ -9207,6 +9207,9 @@
 			<Color Name="EnvironmentLayeredBackground">
 				<Background Type="CT_RAW" Source="4D181424" />
 			</Color>
+			<Color Name="StatusBarBackgroundFillSolutionLoading">
+				<Background Type="CT_RAW" Source="4D000000" />
+			</Color>
 		</Category>
 	</Theme>
 </Themes>
