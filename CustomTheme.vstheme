@@ -5316,12 +5316,12 @@
 				<Foreground Type="CT_RAW" Source="50585775" />
 			</Color>
 			<Color Name="CurrentLineActiveFormat">
-				<Background Type="CT_RAW" Source="FF181424" />
-				<Foreground Type="CT_INVALID" Source="00000000" />
+				<Background Type="CT_RAW" Source="FF252137" />
+				<Foreground Type="CT_RAW" Source="FF252137" />
 			</Color>
 			<Color Name="CurrentLineInactiveFormat">
 				<Background Type="CT_RAW" Source="FF181424" />
-				<Foreground Type="CT_INVALID" Source="00000000" />
+				<Foreground Type="CT_RAW" Source="FF181424" />
 			</Color>
 			<Color Name="outlining.collapsehintadornment">
 				<Background Type="CT_RAW" Source="FF1D1A2B" />
@@ -5545,15 +5545,15 @@
 			</Color>
 			<Color Name="xml doc comment - comment">
 				<Background Type="CT_INVALID" Source="00000000" />
-				<Foreground Type="CT_RAW" Source="FF608B4E" />
+				<Foreground Type="CT_RAW" Source="FF585775" />
 			</Color>
 			<Color Name="xml doc comment - entity reference">
 				<Background Type="CT_INVALID" Source="00000000" />
-				<Foreground Type="CT_RAW" Source="FF608B4E" />
+				<Foreground Type="CT_RAW" Source="FF585775" />
 			</Color>
 			<Color Name="xml doc comment - processing instruction">
 				<Background Type="CT_INVALID" Source="00000000" />
-				<Foreground Type="CT_RAW" Source="FF608B4E" />
+				<Foreground Type="CT_RAW" Source="FF585775" />
 			</Color>
 			<Color Name="regex - comment">
 				<Background Type="CT_INVALID" Source="00000000" />
@@ -5817,11 +5817,11 @@
 			</Color>
 			<Color Name="XML Doc Comment">
 				<Background Type="CT_AUTOMATIC" Source="00000000" />
-				<Foreground Type="CT_RAW" Source="FF57A64A" />
+				<Foreground Type="CT_RAW" Source="FF585775" />
 			</Color>
 			<Color Name="XML Doc Tag">
 				<Background Type="CT_AUTOMATIC" Source="00000000" />
-				<Foreground Type="CT_RAW" Source="FF57A64A" />
+				<Foreground Type="CT_RAW" Source="FF585775" />
 			</Color>
 			<Color Name="CSS Keyword">
 				<Background Type="CT_AUTOMATIC" Source="00000000" />
@@ -9163,7 +9163,7 @@
 
 		<Category Name="Shell" GUID="{73708ded-2d56-4aad-b8eb-73b20d3f4bff}">
 			<Color Name="AccentFillDefault">
-				<Background Type="CT_RAW" Source="FF9184EE" />
+				<Background Type="CT_RAW" Source="FF5F568F" />
 			</Color>
 			<Color Name="AccentFillSecondary">
 				<Background Type="CT_RAW" Source="CC69C3FF" />
@@ -9190,7 +9190,7 @@
 				<Background Type="CT_RAW" Source="FF100C1A" />
 			</Color>
 			<Color Name="EnvironmentBorder">
-				<Background Type="CT_RAW" Source="FF9184EE" />
+				<Background Type="CT_RAW" Source="FF0B0812" />
 			</Color>
 			<Color Name="EnvironmentIndicator">
 				<Background Type="CT_RAW" Source="66757575" />
