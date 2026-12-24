@@ -2585,13 +2585,13 @@
 				<Background Type="CT_RAW" Source="800B0812" />
 			</Color>
 			<Color Name="ScrollBarThumbGlyphPressedBorder">
-				<Background Type="CT_RAW" Source="40A3A5D6" />
+				<Background Type="CT_RAW" Source="FF71669E" />
 			</Color>
 			<Color Name="ScrollBarThumbPressedBorder">
-				<Background Type="CT_RAW" Source="40A3A5D6" />
+				<Background Type="CT_RAW" Source="FF71669E" />
 			</Color>
 			<Color Name="ScrollBarThumbPressedBackground">
-				<Background Type="CT_RAW" Source="40A3A5D6" />
+				<Background Type="CT_RAW" Source="FF71669E" />
 			</Color>
 			<Color Name="AutoHideResizeGrip">
 				<Background Type="CT_RAW" Source="FF29263A" />
@@ -2615,13 +2615,13 @@
 				<Background Type="CT_RAW" Source="FF322F45" />
 			</Color>
 			<Color Name="ScrollBarThumbGlyphMouseOverBorder">
-				<Background Type="CT_RAW" Source="FF322F45" />
+				<Background Type="CT_RAW" Source="FF585775" />
 			</Color>
 			<Color Name="ScrollBarThumbMouseOverBackground">
-				<Background Type="CT_RAW" Source="FF322F45" />
+				<Background Type="CT_RAW" Source="FF585775" />
 			</Color>
 			<Color Name="ScrollBarThumbMouseOverBorder">
-				<Background Type="CT_RAW" Source="FF322F45" />
+				<Background Type="CT_RAW" Source="FF585775" />
 			</Color>
 			<Color Name="ComboBoxSelection">
 				<Background Type="CT_RAW" Source="60A3A5D6" />
@@ -5724,7 +5724,7 @@
 				<Foreground Type="CT_INVALID" Source="00000000" />
 			</Color>
 			<Color Name="deltadiff.add.line">
-				<Background Type="CT_RAW" Source="FF15352C" />
+				<Background Type="CT_RAW" Source="FF252137" />
 				<Foreground Type="CT_INVALID" Source="00000000" />
 			</Color>
 			<Color Name="deltadiff.remove.word">
@@ -5732,8 +5732,8 @@
 				<Foreground Type="CT_RAW" Source="FFFF6666" />
 			</Color>
 			<Color Name="deltadiff.add.word">
-				<Background Type="CT_RAW" Source="FF265E4D" />
-				<Foreground Type="CT_RAW" Source="FF76923C" />
+				<Background Type="CT_RAW" Source="FF29263A" />
+				<Foreground Type="CT_RAW" Source="FF3A3850" />
 			</Color>
 			<Color Name="deltadiff.overview.color">
 				<Background Type="CT_RAW" Source="FF252925" />
@@ -9170,6 +9170,12 @@
 			</Color>
 			<Color Name="AccentFillTertiary">
 				<Background Type="CT_RAW" Source="9969C3FF" />
+			</Color>
+			<Color Name="ControlStrongFillDefault">
+				<Background Type="CT_RAW" Source="FF322F45" />
+			</Color>
+			<Color Name="LayerFillDefault">
+				<Background Type="CT_RAW" Source="4D181424" />
 			</Color>
 			<Color Name="SolidBackgroundFillTertiary">
 				<Background Type="CT_RAW" Source="FF181424" />
